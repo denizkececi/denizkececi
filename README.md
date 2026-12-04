@@ -1,6 +1,5 @@
-<!-- Üst Kısım: Kod Temalı Koyu Banner -->
 <p align="center">
-  <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80" alt="Banner" width="100%" height="220" style="object-fit: cover; border-radius: 8px;" />
+  <img src="YUKARIDA_SÜRÜKLEYİP_BIRAKTIĞIN_GÖRSELİN_LİNKİNİ_BURAYA_YAPIŞTIR" alt="Deniz Keçeci Banner" width="100%" style="border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.5); object-fit: cover;" />
 </p>
 
 # Hi, I'm Deniz Keçeci 👋
