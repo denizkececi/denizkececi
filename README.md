@@ -8,7 +8,7 @@
 
 Focused on building a strong foundation in algorithms, mathematical modeling, and software development.
 
-- 🌱 Currently sharpening my skills in **Python** and **MATLAB**.
+- 🌱 Currently sharpening my skills in **Python** , **MATLAB** and **SQL**.
 - 💻 Uploading my coursework and beginner scripts here to track my progress.
 
 ---
