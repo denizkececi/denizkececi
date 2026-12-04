@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="YUKARIDA_SÜRÜKLEYİP_BIRAKTIĞIN_GÖRSELİN_LİNKİNİ_BURAYA_YAPIŞTIR" alt="Deniz Keçeci Banner" width="100%" style="border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.5); object-fit: cover;" />
+  <img src="https://images.unsplash.com/vector-1782220865621-07a638603db3?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Deniz Keçeci Banner" width="100%" style="border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.5); object-fit: cover;" />
 </p>
 
 # Hi, I'm Deniz Keçeci 👋
