@@ -15,7 +15,7 @@ Focused on building a strong foundation in algorithms, mathematical modeling, an
 
 ### Connect with me:
 <p align="left">
-  <a href="https://www.linkedin.com/in/deniz-ke%C3%A7eci-782506255/" target="blank">
+  <a href="https://www.linkedin.com/in/deniz-kececi-782506255/" target="blank">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="32" width="32" />
   </a>
 </p>
