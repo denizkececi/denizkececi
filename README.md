@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Computer%20Science%20%26%20Math&fontSize=40" alt="Computer Science & Math" width="100%" />
+  <img src="https://wallpaperaccess.com/full/237647.jpg" alt="Computer Science & Math" width="100%" />
 </p>
 
 # Hi, I'm Deniz Keçeci 👋
