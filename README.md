@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://media.giphy.com/media/13HBDT4QSTpveU/giphy.gif" alt="Coding Cat" width="400" style="border-radius: 10px;" />
+  <img src="https://images.unsplash.com/photo-1635372722656-389f87a941b7?q=80&w=1631&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Coding Cat" width="400" style="border-radius: 10px;" />
 </p>
 
 # Hi, I'm Deniz Keçeci 👋
