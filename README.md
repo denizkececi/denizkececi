@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://images.unsplash.com/photo-1635372722656-389f87a941b7?q=80&w=1631&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Coding Cat" width="400" style="border-radius: 10px;" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Computer%20Science%20%26%20Math&fontSize=40)" alt="Coding Cat" width="400" style="border-radius: 10px;" />
 </p>
 
 # Hi, I'm Deniz Keçeci 👋
@@ -8,7 +8,7 @@
 
 Focused on building a strong foundation in algorithms, mathematical modeling, and software development.
 
-- 🌱 Currently sharpening my skills in **Python** , **MATLAB** and **SQL**.
+- 🌱 Currently sharpening my skills in **Python**, **MATLAB** and **SQL**.
 - 💻 Uploading my coursework and beginner scripts here to track my progress.
 
 ---
